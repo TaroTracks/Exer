@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+ <script>
+        function cambiarFondo() {
+            var secciones = document.querySelectorAll('section');
+
+            for (var i = 0; i < secciones.length; i++) {
+                secciones[i].style.backgroundColor = 'blue';
+            }
+        }
+</script>
+
+</head>
+
+<body>
+    <section>
+        <h3>Sección 1</h3>
+        <p>Contenido de la primera sección.</p>
+    </section>
+
+    <section>
+        <h3>Sección 2</h3>
+        <p>Contenido de la segunda sección.</p>
+    </section>
+
+    <section>
+        <h3>Sección 3</h3>
+        <p>Contenido de la tercera sección.</p>
+    </section>
+
+    <button onclick="cambiarFondo()">Cambiar color de fondo</button>
+
+</body>
+</html>

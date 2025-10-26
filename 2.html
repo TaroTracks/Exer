@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+    <script>
+        function cambiarColor() {
+            var notas = document.getElementsByClassName('nota');
+            for (var i = 0; i < notas.length; i++) {
+                notas[i].style.color = 'blue';
+            }
+        }
+    </script>
+</head>
+<body>
+    <h2>Notas</h2>
+
+    <p class="nota">Nota 1</p>
+    <p class="nota">Nota 2</p>
+    <p class="nota">Nose</p>
+
+    <button onclick="cambiarColor()">Cambiar color de notas</button>
+
+</body>
+</html>

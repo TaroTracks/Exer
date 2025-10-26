@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script>
+        function mostrarOcultar() {
+            var imagen = document.querySelector('#foto');
+
+            if (imagen.style.display === 'none') {
+                imagen.style.display = 'block';
+            } else {
+                imagen.style.display = 'none';
+            }
+        }
+    </script>
+
+</head>
+<body>
+    <img id="foto" src="https://pbs.twimg.com/media/G3i-JgsWQAAEhnX?format=jpg&name=medium" 
+         alt="Gato bonito" width="300">
+
+    <br><br>
+
+    <button onclick="mostrarOcultar()">Mostrar / Ocultar Imagen</button>
+
+</body>
+</html>

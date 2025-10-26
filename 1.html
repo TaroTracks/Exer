@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script>
+        function cambio(){
+            var texto;
+
+            if(document.getElementById('texto').value=='BOOOH!'){
+                texto= 'Pagina original';
+            }else{
+                texto= 'BOOOH!';
+            }
+            document.getElementById('texto').value= texto;
+        }
+    </script>
+</head>
+
+<body>
+    <input id="texto" value="Pagina original" onclick="cambio();">
+
+</body>
+</html>
